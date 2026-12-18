@@ -90,6 +90,8 @@ class ComposerStaticInitb3347f273606468d3231d4a1706db6ae
         'EqualizeDigital\\AccessibilityChecker\\Admin\\Admin_Footer_Text' => __DIR__ . '/../..' . '/admin/class-admin-footer-text.php',
         'EqualizeDigital\\AccessibilityChecker\\Admin\\Dismiss_Reasons' => __DIR__ . '/../..' . '/admin/class-dismiss-reasons.php',
         'EqualizeDigital\\AccessibilityChecker\\Admin\\IgnoreUI' => __DIR__ . '/../..' . '/admin/class-ignore-ui.php',
+        'EqualizeDigital\\AccessibilityChecker\\Admin\\IssueMatcher' => __DIR__ . '/../..' . '/admin/IssueMatcher.php',
+        'EqualizeDigital\\AccessibilityChecker\\Admin\\IssueSignature' => __DIR__ . '/../..' . '/admin/IssueSignature.php',
         'EqualizeDigital\\AccessibilityChecker\\Admin\\MenuOrder' => __DIR__ . '/../..' . '/admin/MenuOrder.php',
         'EqualizeDigital\\AccessibilityChecker\\Admin\\Upgrade_Promotion' => __DIR__ . '/../..' . '/admin/class-upgrade-promotion.php',
         'EqualizeDigital\\AccessibilityChecker\\Blocks\\SimplifiedSummaryBlock' => __DIR__ . '/../..' . '/includes/classes/Blocks/SimplifiedSummaryBlock.php',

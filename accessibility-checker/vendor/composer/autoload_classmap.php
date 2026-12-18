@@ -60,6 +60,8 @@ return array(
     'EqualizeDigital\\AccessibilityChecker\\Admin\\Admin_Footer_Text' => $baseDir . '/admin/class-admin-footer-text.php',
     'EqualizeDigital\\AccessibilityChecker\\Admin\\Dismiss_Reasons' => $baseDir . '/admin/class-dismiss-reasons.php',
     'EqualizeDigital\\AccessibilityChecker\\Admin\\IgnoreUI' => $baseDir . '/admin/class-ignore-ui.php',
+    'EqualizeDigital\\AccessibilityChecker\\Admin\\IssueMatcher' => $baseDir . '/admin/IssueMatcher.php',
+    'EqualizeDigital\\AccessibilityChecker\\Admin\\IssueSignature' => $baseDir . '/admin/IssueSignature.php',
     'EqualizeDigital\\AccessibilityChecker\\Admin\\MenuOrder' => $baseDir . '/admin/MenuOrder.php',
     'EqualizeDigital\\AccessibilityChecker\\Admin\\Upgrade_Promotion' => $baseDir . '/admin/class-upgrade-promotion.php',
     'EqualizeDigital\\AccessibilityChecker\\Blocks\\SimplifiedSummaryBlock' => $baseDir . '/includes/classes/Blocks/SimplifiedSummaryBlock.php',
